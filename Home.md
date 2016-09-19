@@ -35,6 +35,7 @@ Stop thread.
 Remove break point. Add com.vertaler.ruen:2.1.7 string to the SelendroidCapabilities.
 
 **_How to find elements locators_**
+
 Add breakpoint to that line 
 `driver.findElement(By.id("etInput")).sendKeys("test text");`
 When you will write new test you can add any line that you want just to start debugging. For example `System.out.println("Hello world!");` and add breakpoint.
