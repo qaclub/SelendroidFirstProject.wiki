@@ -41,4 +41,4 @@ Debug your project one more time.
 When thread will pause open that link - http://localhost:4444/inspector
 You will see list of elements that present on current page of your application. If you change the page you need to refresh the page. 
 
-Thats all! Happy coding!
+That's all! Happy coding!
