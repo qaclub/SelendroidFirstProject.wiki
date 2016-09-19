@@ -28,7 +28,8 @@ Clone this project and import to your favorite IDE. Run test.
 Add breakpoint to that line 
 `driver = new SelendroidDriver(capabilitites);`
 and run script in debug mode.
-When thread will pause open this link http://localhost:4444/wd/hub/status
+When thread will pause open this link [http://localhost:4444/wd/hub/status](http://localhost:4444/wd/hub/status)
+
 Find 'appId' and copy value. Don't mess up with this appId - "appId":"io.selendroid.androiddriver:0.17.0" this is part of selendroid and we don't need this. For our .apk file 'Russian_English_Translator_v2.1.7.apk' it will be "appId":"com.vertaler.ruen:2.1.7"
 Stop thread.
 Remove break point. Add com.vertaler.ruen:2.1.7 string to the SelendroidCapabilities.
@@ -38,7 +39,8 @@ Add breakpoint to that line
 `driver.findElement(By.id("etInput")).sendKeys("test text");`
 When you will write new test you can add any line that you want just to start debugging. For example `System.out.println("Hello world!");` and add breakpoint.
 Debug your project one more time.
-When thread will pause open that link - http://localhost:4444/inspector
+When thread will pause open that link - [http://localhost:4444/inspector](http://localhost:4444/inspector)
+
 You will see list of elements that present on current page of your application. If you change the page you need to refresh the page. 
 
 That's all! Happy coding!
